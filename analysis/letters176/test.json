@@ -1,0 +1,803 @@
+{
+  "first_title": "0\n0",
+  "last_number": "100000",
+  "marker": "00100000",
+  "house": "самосовершенствуясь, помни: кто неизменно начинает поиски с одного места, не продвинется далеко",
+  "raw_six_bit_hits": 30,
+  "byte_hits": 11,
+  "spaces": [
+    {
+      "pos": 40,
+      "row": 5,
+      "byte_in_row": 8,
+      "bit_col": 57,
+      "house": " ",
+      "letter7": "Т",
+      "pair6": "ИК",
+      "flat": "F",
+      "lf": "F",
+      "crlf": "F"
+    },
+    {
+      "pos": 52,
+      "row": 7,
+      "byte_in_row": 4,
+      "bit_col": 25,
+      "house": " ",
+      "letter7": "М",
+      "pair6": "ЫД",
+      "flat": "b",
+      "lf": "b",
+      "crlf": "b"
+    },
+    {
+      "pos": 59,
+      "row": 8,
+      "byte_in_row": 3,
+      "bit_col": 17,
+      "house": " ",
+      "letter7": "Г",
+      "pair6": "РО",
+      "flat": "6",
+      "lf": "6",
+      "crlf": "6"
+    },
+    {
+      "pos": 78,
+      "row": 10,
+      "byte_in_row": 6,
+      "bit_col": 41,
+      "house": " ",
+      "letter7": "С",
+      "pair6": "ЗА",
+      "flat": "Q",
+      "lf": "0",
+      "crlf": "T"
+    },
+    {
+      "pos": 95,
+      "row": 12,
+      "byte_in_row": 7,
+      "bit_col": 49,
+      "house": " ",
+      "letter7": "О",
+      "pair6": "ЕЕ",
+      "flat": "l",
+      "lf": "v",
+      "crlf": "Y"
+    },
+    {
+      "pos": 108,
+      "row": 14,
+      "byte_in_row": 4,
+      "bit_col": 25,
+      "house": " ",
+      "letter7": "Н",
+      "pair6": "МЫ",
+      "flat": "3",
+      "lf": "8",
+      "crlf": "w"
+    },
+    {
+      "pos": 111,
+      "row": 14,
+      "byte_in_row": 7,
+      "bit_col": 49,
+      "house": " ",
+      "letter7": "В",
+      "pair6": "ЕМ",
+      "flat": "p",
+      "lf": "N",
+      "crlf": "p"
+    },
+    {
+      "pos": 124,
+      "row": 16,
+      "byte_in_row": 4,
+      "bit_col": 25,
+      "house": " ",
+      "letter7": "А",
+      "pair6": "ЕЙ",
+      "flat": "m",
+      "lf": "7",
+      "crlf": "M"
+    },
+    {
+      "pos": 136,
+      "row": 17,
+      "byte_in_row": 8,
+      "bit_col": 57,
+      "house": " ",
+      "letter7": "Е",
+      "pair6": "РА",
+      "flat": "a",
+      "lf": "x",
+      "crlf": "2"
+    },
+    {
+      "pos": 141,
+      "row": 18,
+      "byte_in_row": 5,
+      "bit_col": 33,
+      "house": " ",
+      "letter7": "Ш",
+      "pair6": "ПЕ",
+      "flat": "y",
+      "lf": "C",
+      "crlf": "Q"
+    },
+    {
+      "pos": 164,
+      "row": 21,
+      "byte_in_row": 4,
+      "bit_col": 25,
+      "house": " ",
+      "letter7": "Т",
+      "pair6": "ОГ",
+      "flat": "A",
+      "lf": "h",
+      "crlf": "T"
+    }
+  ],
+  "letters_6": 352,
+  "letters_7": 176,
+  "nonletters": [
+    {
+      "pos": 39,
+      "row": 5,
+      "byte_in_row": 7,
+      "bit_col": 49,
+      "house": ",",
+      "letter7": "А",
+      "pair6": "РЩ",
+      "flat": "7",
+      "lf": "7",
+      "crlf": "7"
+    },
+    {
+      "pos": 40,
+      "row": 5,
+      "byte_in_row": 8,
+      "bit_col": 57,
+      "house": " ",
+      "letter7": "Т",
+      "pair6": "ИК",
+      "flat": "F",
+      "lf": "F",
+      "crlf": "F"
+    },
+    {
+      "pos": 51,
+      "row": 7,
+      "byte_in_row": 3,
+      "bit_col": 17,
+      "house": ":",
+      "letter7": "А",
+      "pair6": "ИВ",
+      "flat": "M",
+      "lf": "M",
+      "crlf": "M"
+    },
+    {
+      "pos": 52,
+      "row": 7,
+      "byte_in_row": 4,
+      "bit_col": 25,
+      "house": " ",
+      "letter7": "М",
+      "pair6": "ЫД",
+      "flat": "b",
+      "lf": "b",
+      "crlf": "b"
+    },
+    {
+      "pos": 59,
+      "row": 8,
+      "byte_in_row": 3,
+      "bit_col": 17,
+      "house": " ",
+      "letter7": "Г",
+      "pair6": "РО",
+      "flat": "6",
+      "lf": "6",
+      "crlf": "6"
+    },
+    {
+      "pos": 78,
+      "row": 10,
+      "byte_in_row": 6,
+      "bit_col": 41,
+      "house": " ",
+      "letter7": "С",
+      "pair6": "ЗА",
+      "flat": "Q",
+      "lf": "0",
+      "crlf": "T"
+    },
+    {
+      "pos": 95,
+      "row": 12,
+      "byte_in_row": 7,
+      "bit_col": 49,
+      "house": " ",
+      "letter7": "О",
+      "pair6": "ЕЕ",
+      "flat": "l",
+      "lf": "v",
+      "crlf": "Y"
+    },
+    {
+      "pos": 108,
+      "row": 14,
+      "byte_in_row": 4,
+      "bit_col": 25,
+      "house": " ",
+      "letter7": "Н",
+      "pair6": "МЫ",
+      "flat": "3",
+      "lf": "8",
+      "crlf": "w"
+    },
+    {
+      "pos": 111,
+      "row": 14,
+      "byte_in_row": 7,
+      "bit_col": 49,
+      "house": " ",
+      "letter7": "В",
+      "pair6": "ЕМ",
+      "flat": "p",
+      "lf": "N",
+      "crlf": "p"
+    },
+    {
+      "pos": 124,
+      "row": 16,
+      "byte_in_row": 4,
+      "bit_col": 25,
+      "house": " ",
+      "letter7": "А",
+      "pair6": "ЕЙ",
+      "flat": "m",
+      "lf": "7",
+      "crlf": "M"
+    },
+    {
+      "pos": 135,
+      "row": 17,
+      "byte_in_row": 7,
+      "bit_col": 49,
+      "house": ",",
+      "letter7": "Р",
+      "pair6": "ОХ",
+      "flat": "5",
+      "lf": "w",
+      "crlf": "g"
+    },
+    {
+      "pos": 136,
+      "row": 17,
+      "byte_in_row": 8,
+      "bit_col": 57,
+      "house": " ",
+      "letter7": "Е",
+      "pair6": "РА",
+      "flat": "a",
+      "lf": "x",
+      "crlf": "2"
+    },
+    {
+      "pos": 141,
+      "row": 18,
+      "byte_in_row": 5,
+      "bit_col": 33,
+      "house": " ",
+      "letter7": "Ш",
+      "pair6": "ПЕ",
+      "flat": "y",
+      "lf": "C",
+      "crlf": "Q"
+    },
+    {
+      "pos": 164,
+      "row": 21,
+      "byte_in_row": 4,
+      "bit_col": 25,
+      "house": " ",
+      "letter7": "Т",
+      "pair6": "ОГ",
+      "flat": "A",
+      "lf": "h",
+      "crlf": "T"
+    }
+  ],
+  "rule_five_indices": [
+    39,
+    40,
+    52,
+    59,
+    78,
+    108,
+    111,
+    124,
+    136,
+    141,
+    164
+  ],
+  "direct": {
+    "seven_left": "ТМГСОНВАЕШТ",
+    "seven_right": "ЗСЬТДРЬЫИУБ",
+    "six_odd_left": "ИЫРЗЕМЕЕРПО",
+    "six_odd_right": "НШОНРСВООАЛ",
+    "six_even_left": "КДОАЕЫМЙАЕГ",
+    "six_even_right": "ЯИСИАПЛСМДИ"
+  },
+  "tests": {
+    "flat_spaces_left": {
+      "result": "Fb6Ql3pmayA",
+      "valid": true,
+      "outside": []
+    },
+    "flat_spaces_left_reverse": {
+      "result": "Ayamp3lQ6bF",
+      "valid": true,
+      "outside": []
+    },
+    "flat_spaces_right": {
+      "result": "wRRlQO4kECl",
+      "valid": true,
+      "outside": []
+    },
+    "flat_spaces_right_reverse": {
+      "result": "lCEk4OQlRRw",
+      "valid": true,
+      "outside": []
+    },
+    "flat_rule5_left": {
+      "result": "7Fb6Q3pmayA",
+      "valid": true,
+      "outside": []
+    },
+    "flat_rule5_left_reverse": {
+      "result": "Ayamp3Q6bF7",
+      "valid": true,
+      "outside": []
+    },
+    "flat_rule5_right": {
+      "result": "xwRRlO4kECl",
+      "valid": true,
+      "outside": []
+    },
+    "flat_rule5_right_reverse": {
+      "result": "lCEk4OlRRwx",
+      "valid": true,
+      "outside": []
+    },
+    "flat_offset-1_left": {
+      "result": "7Mc0v8N75Q5",
+      "valid": true,
+      "outside": []
+    },
+    "flat_offset-1_right": {
+      "result": "xMj9Nv6aMJq",
+      "valid": true,
+      "outside": []
+    },
+    "flat_offset1_left": {
+      "result": "5MHN9pL9QNq",
+      "valid": true,
+      "outside": []
+    },
+    "flat_offset1_right": {
+      "result": "2yjv0cpOfej",
+      "valid": true,
+      "outside": []
+    },
+    "lf_spaces_left": {
+      "result": "Fb60v8N7xCh",
+      "valid": true,
+      "outside": []
+    },
+    "lf_spaces_left_reverse": {
+      "result": "hCx7N8v06bF",
+      "valid": true,
+      "outside": []
+    },
+    "lf_spaces_right": {
+      "result": "wMj9NvcM7xB",
+      "valid": true,
+      "outside": []
+    },
+    "lf_spaces_right_reverse": {
+      "result": "Bx7McvN9jMw",
+      "valid": true,
+      "outside": []
+    },
+    "lf_rule5_left": {
+      "result": "7Fb608N7xCh",
+      "valid": true,
+      "outside": []
+    },
+    "lf_rule5_left_reverse": {
+      "result": "hCx7N806bF7",
+      "valid": true,
+      "outside": []
+    },
+    "lf_rule5_right": {
+      "result": "xwMj9vcM7xB",
+      "valid": true,
+      "outside": []
+    },
+    "lf_rule5_right_reverse": {
+      "result": "Bx7Mcv9jMwx",
+      "valid": true,
+      "outside": []
+    },
+    "lf_offset-1_left": {
+      "result": "7McTYwpMwxy",
+      "valid": true,
+      "outside": []
+    },
+    "lf_offset-1_right": {
+      "result": "x7VCz3\nbFfj",
+      "valid": false,
+      "outside": []
+    },
+    "lf_offset1_left": {
+      "result": "5MHQl3pm5Q5",
+      "valid": true,
+      "outside": []
+    },
+    "lf_offset1_right": {
+      "result": "2RRlQO6aMJq",
+      "valid": true,
+      "outside": []
+    },
+    "crlf_spaces_left": {
+      "result": "Fb6TYwpM2QT",
+      "valid": true,
+      "outside": []
+    },
+    "crlf_spaces_left_reverse": {
+      "result": "TQ2MpwYT6bF",
+      "valid": true,
+      "outside": []
+    },
+    "crlf_spaces_right": {
+      "result": "w7VCz3\nM5f7",
+      "valid": false,
+      "outside": []
+    },
+    "crlf_spaces_right_reverse": {
+      "result": "7f5M\n3zCV7w",
+      "valid": false,
+      "outside": []
+    },
+    "crlf_rule5_left": {
+      "result": "7Fb6TwpM2QT",
+      "valid": true,
+      "outside": []
+    },
+    "crlf_rule5_left_reverse": {
+      "result": "TQ2MpwT6bF7",
+      "valid": true,
+      "outside": []
+    },
+    "crlf_rule5_right": {
+      "result": "xw7VC3\nM5f7",
+      "valid": false,
+      "outside": []
+    },
+    "crlf_rule5_right_reverse": {
+      "result": "7f5M\n3CV7wx",
+      "valid": false,
+      "outside": []
+    },
+    "crlf_offset-1_left": {
+      "result": "7Mc42+3RgaK",
+      "valid": false,
+      "outside": []
+    },
+    "crlf_offset-1_right": {
+      "result": "xmuGGaO1/Ea",
+      "valid": false,
+      "outside": []
+    },
+    "crlf_offset1_left": {
+      "result": "5MH0v8N7wxy",
+      "valid": true,
+      "outside": []
+    },
+    "crlf_offset1_right": {
+      "result": "2Mj9Nv\rbFfj",
+      "valid": false,
+      "outside": []
+    },
+    "hex_left": {
+      "result": "d5440270205",
+      "valid": true,
+      "outside": []
+    },
+    "hex_left_reverse": {
+      "result": "5020720445d",
+      "valid": true,
+      "outside": []
+    },
+    "hex_right": {
+      "result": "81bc2a04413",
+      "valid": true,
+      "outside": []
+    },
+    "hex_right_reverse": {
+      "result": "31440a2cb18",
+      "valid": true,
+      "outside": []
+    },
+    "hex_first176_left": {
+      "result": "d5440270205",
+      "valid": true,
+      "outside": []
+    },
+    "hex_first176_left_reverse": {
+      "result": "5020720445d",
+      "valid": true,
+      "outside": []
+    },
+    "hex_first176_right": {
+      "result": "049bfcb86e8",
+      "valid": true,
+      "outside": []
+    },
+    "hex_first176_right_reverse": {
+      "result": "8e68bcfb940",
+      "valid": true,
+      "outside": []
+    },
+    "hex_last176_left": {
+      "result": "a2fd44d2e44",
+      "valid": true,
+      "outside": []
+    },
+    "hex_last176_left_reverse": {
+      "result": "44e2d44df2a",
+      "valid": true,
+      "outside": []
+    },
+    "hex_last176_right": {
+      "result": "81bc2a04413",
+      "valid": true,
+      "outside": []
+    },
+    "hex_last176_right_reverse": {
+      "result": "31440a2cb18",
+      "valid": true,
+      "outside": []
+    },
+    "public_left": {
+      "result": "iuikR4LAAIU",
+      "valid": true,
+      "outside": []
+    },
+    "public_left_reverse": {
+      "result": "UIAAL4Rkiui",
+      "valid": true,
+      "outside": []
+    },
+    "public_right": {
+      "result": "q+sSEdyDO9A",
+      "valid": false,
+      "outside": []
+    },
+    "public_right_reverse": {
+      "result": "A9ODydESs+q",
+      "valid": false,
+      "outside": []
+    },
+    "public_first176_left": {
+      "result": "iuikR4LAAIU",
+      "valid": true,
+      "outside": []
+    },
+    "public_first176_left_reverse": {
+      "result": "UIAAL4Rkiui",
+      "valid": true,
+      "outside": []
+    },
+    "public_first176_right": {
+      "result": "baYLWRWAABS",
+      "valid": true,
+      "outside": []
+    },
+    "public_first176_right_reverse": {
+      "result": "SBAAWRWLYab",
+      "valid": true,
+      "outside": []
+    },
+    "public_last176_left": {
+      "result": "loLYhFxUXrd",
+      "valid": true,
+      "outside": []
+    },
+    "public_last176_left_reverse": {
+      "result": "drXUxFhYLol",
+      "valid": true,
+      "outside": []
+    },
+    "public_last176_right": {
+      "result": "q+sSEdyDO9A",
+      "valid": false,
+      "outside": []
+    },
+    "public_last176_right_reverse": {
+      "result": "A9ODydESs+q",
+      "valid": false,
+      "outside": []
+    },
+    "by_row_left": {
+      "result": "ab20jQN3O2A",
+      "valid": true,
+      "outside": []
+    },
+    "by_row_right": {
+      "result": "43d5MjKPKI3",
+      "valid": true,
+      "outside": []
+    },
+    "by_byte_left": {
+      "result": "bb1bTa5fAD3",
+      "valid": true,
+      "outside": []
+    },
+    "by_byte_right": {
+      "result": "849fc9iYUlA",
+      "valid": true,
+      "outside": []
+    },
+    "by_one_bit_left": {
+      "result": "4c63Mq·GnV·",
+      "valid": false,
+      "outside": [
+        7,
+        11
+      ]
+    },
+    "by_one_bit_right": {
+      "result": "dafcaj·QZs·",
+      "valid": false,
+      "outside": [
+        7,
+        11
+      ]
+    },
+    "by_word_before_left": {
+      "result": "af78bT9GG6Q",
+      "valid": true,
+      "outside": []
+    },
+    "by_word_before_right": {
+      "result": "a953kukAYdg",
+      "valid": true,
+      "outside": []
+    },
+    "by_word_after_left": {
+      "result": "b00ajvQqogd",
+      "valid": true,
+      "outside": []
+    },
+    "by_word_after_right": {
+      "result": "1541MbyNavn",
+      "valid": true,
+      "outside": []
+    },
+    "by_gap_before_left": {
+      "result": "d0bfk0gS9DA",
+      "valid": true,
+      "outside": []
+    },
+    "by_gap_before_right": {
+      "result": "ac5aOVeuylE",
+      "valid": true,
+      "outside": []
+    },
+    "by_gap_after_left": {
+      "result": "1b6573yGRxn",
+      "valid": true,
+      "outside": []
+    },
+    "by_gap_after_right": {
+      "result": "83fbbkTAA+d",
+      "valid": false,
+      "outside": []
+    },
+    "flat_clock": {
+      "result": "Fb6Ql3pmaYA",
+      "valid": true,
+      "outside": []
+    },
+    "flat_smiles": {
+      "result": "fB6ql3pmaYa",
+      "valid": true,
+      "outside": []
+    },
+    "lf_clock": {
+      "result": "Fb60v8N7xch",
+      "valid": true,
+      "outside": []
+    },
+    "lf_smiles": {
+      "result": "fB60v8n7xCh",
+      "valid": true,
+      "outside": []
+    },
+    "crlf_clock": {
+      "result": "Fb6TYwpM2qT",
+      "valid": true,
+      "outside": []
+    },
+    "crlf_smiles": {
+      "result": "fB6tyWpm2Qt",
+      "valid": true,
+      "outside": []
+    },
+    "seven_left_keyboard": {
+      "result": "nvucjydftin",
+      "valid": true,
+      "outside": []
+    },
+    "seven_left_latin": {
+      "result": "tmgsonvaesht",
+      "valid": false,
+      "outside": []
+    },
+    "seven_right_keyboard": {
+      "result": "pcmnlhmsbe,",
+      "valid": false,
+      "outside": []
+    },
+    "seven_right_latin": {
+      "result": "zs'tdr'yiub",
+      "valid": false,
+      "outside": []
+    },
+    "six_odd_left_keyboard": {
+      "result": "bshptvtthgj",
+      "valid": true,
+      "outside": []
+    },
+    "six_odd_left_latin": {
+      "result": "iyrzemeerpo",
+      "valid": true,
+      "outside": []
+    },
+    "six_odd_right_keyboard": {
+      "result": "yijyhcdjjfk",
+      "valid": true,
+      "outside": []
+    },
+    "six_odd_right_latin": {
+      "result": "nshonrsvooal",
+      "valid": false,
+      "outside": []
+    },
+    "six_even_left_keyboard": {
+      "result": "rljftsvqftu",
+      "valid": true,
+      "outside": []
+    },
+    "six_even_left_latin": {
+      "result": "kdoaeymyaeg",
+      "valid": true,
+      "outside": []
+    },
+    "six_even_right_keyboard": {
+      "result": "zbcbfgkcvlb",
+      "valid": true,
+      "outside": []
+    },
+    "six_even_right_latin": {
+      "result": "yaisiaplsmdi",
+      "valid": false,
+      "outside": []
+    }
+  }
+}

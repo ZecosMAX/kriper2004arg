@@ -1,0 +1,71 @@
+{
+  "source": "https://github.com/syzwfmi/00/blob/2b6a327995c9da9175cba9e2da959a85e0061db2/комменты/comments.json",
+  "git_blob_sha1": "f832755ad820da02e2eda5ec0e3a07e55ee4b7ae",
+  "video": "https://www.youtube.com/watch?v=LXYMa45krME",
+  "comments": 6157,
+  "unique_ids": 6157,
+  "unique_channels": 5179,
+  "root": 5035,
+  "selected": [
+    {
+      "id": "Ugzi_jzkp8XLXQiHkaZ4AaABAg",
+      "parent": "root",
+      "author": "@zocisz",
+      "text": "ФОНОНЫ",
+      "_time_text": "3 hours ago",
+      "author_is_uploader": false,
+      "is_favorited": false,
+      "is_pinned": false
+    },
+    {
+      "id": "UgzfFTZAZEnZ4Qk-VYV4AaABAg",
+      "parent": "root",
+      "author": "@lightonight",
+      "text": "Астра 6.3 уже решает твое посладние.",
+      "_time_text": "3 hours ago",
+      "author_is_uploader": false,
+      "is_favorited": false,
+      "is_pinned": false
+    },
+    {
+      "id": "UgzfFTZAZEnZ4Qk-VYV4AaABAg.AeUXnkykpzaAeUXx1c-QA5",
+      "parent": "UgzfFTZAZEnZ4Qk-VYV4AaABAg",
+      "author": "@NaPerilah",
+      "text": "Кстати да, нейронки АРГшки покоцали нехило :(\n\nРади фана закинула уравнение и шахматы в сраный \"обзор ИИ\" гугловский, он верно решил и первое (сошлось с моим) и второе (судя по комментам, я в шахматы не играю)",
+      "_time_text": "3 hours ago",
+      "author_is_uploader": false,
+      "is_favorited": false,
+      "is_pinned": false
+    },
+    {
+      "id": "UgzfFTZAZEnZ4Qk-VYV4AaABAg.AeUXnkykpzaAeUccDhbGPu",
+      "parent": "UgzfFTZAZEnZ4Qk-VYV4AaABAg.AeUXnkykpzaAeUYHNbswv0",
+      "author": "@NaPerilah",
+      "text": " @lightonight  ну бля так скушна(",
+      "_time_text": "2 hours ago",
+      "author_is_uploader": false,
+      "is_favorited": false,
+      "is_pinned": false
+    },
+    {
+      "id": "UgzmlfnuBkNQ7PuPRCh4AaABAg",
+      "parent": "root",
+      "author": "@paranoidset",
+      "text": "все таки приняли в цикаду",
+      "_time_text": "3 hours ago",
+      "author_is_uploader": false,
+      "is_favorited": false,
+      "is_pinned": false
+    },
+    {
+      "id": "UgzKMGCYzUsRcpSJ01N4AaABAg",
+      "parent": "root",
+      "author": "@w3ndaire",
+      "text": "страшно",
+      "_time_text": "4 hours ago",
+      "author_is_uploader": false,
+      "is_favorited": false,
+      "is_pinned": false
+    }
+  ]
+}

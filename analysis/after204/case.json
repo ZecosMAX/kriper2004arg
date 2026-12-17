@@ -1,0 +1,78 @@
+{
+  "checked": "2026-12-17",
+  "voices": [
+    4,
+    7,
+    11
+  ],
+  "screenshot": [
+    4,
+    6,
+    10
+  ],
+  "method": {
+    "original": "a666COLMrsM",
+    "voices_selected_capital": "a666coLmrsM",
+    "voices_selected_swap": "a666COlMrsm",
+    "voices_rest_capital": "A666COlMRSm",
+    "voices_rest_swap": "A666coLmRSM",
+    "screenshot_selected_capital": "a666cOlmrSm",
+    "screenshot_selected_swap": "a666CoLMrSM",
+    "screenshot_rest_capital": "A666CoLMRsM",
+    "screenshot_rest_swap": "A666cOlmRsm"
+  },
+  "results": [
+    {
+      "id": "mPEs-TdmdQk",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DmPEs-TdmdQk",
+      "status": 200,
+      "title": "конец",
+      "author": "kriper2004 live"
+    },
+    {
+      "id": "a666COLMrsM",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Da666COLMrsM",
+      "status": 404
+    },
+    {
+      "id": "a666coLmrsM",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Da666coLmrsM",
+      "status": 404
+    },
+    {
+      "id": "a666COlMrsm",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Da666COlMrsm",
+      "status": 400
+    },
+    {
+      "id": "A666COlMRSm",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DA666COlMRSm",
+      "status": 400
+    },
+    {
+      "id": "A666coLmRSM",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DA666coLmRSM",
+      "status": 404
+    },
+    {
+      "id": "a666cOlmrSm",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Da666cOlmrSm",
+      "status": 400
+    },
+    {
+      "id": "a666CoLMrSM",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Da666CoLMrSM",
+      "status": 404
+    },
+    {
+      "id": "A666CoLMRsM",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DA666CoLMRsM",
+      "status": 404
+    },
+    {
+      "id": "A666cOlmRsm",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DA666cOlmRsm",
+      "status": 400
+    }
+  ]
+}

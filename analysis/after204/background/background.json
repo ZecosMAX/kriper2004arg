@@ -1,0 +1,671 @@
+{
+  "source_sha256": {
+    "h264": "c85b0aea0f56ee6a4ed7857e001c39c0d7e1d542ff1759852deb863bb8bb5113",
+    "vp9": "5f517230d4c161b26b4bd5d1a1dc4c736c483de2daa77318979219d2fbf2414d"
+  },
+  "format": "8-bit YUV 4:2:0, Y 1280x720, Cb + Cr 640x360",
+  "mask": "Y > 95 in any frame in either stream, dilated by square radius in Y pixels",
+  "coordinate_system": "0-based in each native plane",
+  "shared": "Smaller magnitude of the two per-row median residuals if signs agree, else 0",
+  "results": {
+    "5": {
+      "intro": {
+        "start_frame": 0,
+        "frames": 650,
+        "Y": {
+          "valid_samples": 767197,
+          "available_percent": 83.246,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.39385,
+          "abs_max": 0.77385,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 268.64375,
+              "rows_per_cycle": 2.68013
+            },
+            "vp9": {
+              "cycles_per_screen": 268.6625,
+              "rows_per_cycle": 2.67994
+            }
+          }
+        },
+        "Cb": {
+          "valid_samples": 190837,
+          "available_percent": 82.829,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.48179,
+          "abs_max": 1.29538,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 91.38125,
+              "rows_per_cycle": 3.93954
+            },
+            "vp9": {
+              "cycles_per_screen": 91.35625,
+              "rows_per_cycle": 3.94062
+            }
+          }
+        },
+        "Cr": {
+          "valid_samples": 190837,
+          "available_percent": 82.829,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.45462,
+          "abs_max": 1.76615,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 91.38125,
+              "rows_per_cycle": 3.93954
+            },
+            "vp9": {
+              "cycles_per_screen": 5.39375,
+              "rows_per_cycle": 66.74392
+            }
+          }
+        },
+        "h264_abs_cb_alias_error": 0.025,
+        "vp9_abs_cb_alias_error": 0.01875
+      },
+      "middle": {
+        "start_frame": 650,
+        "frames": 850,
+        "Y": {
+          "valid_samples": 541888,
+          "available_percent": 58.799,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.65294,
+          "abs_max": 1.22,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 225.00625,
+              "rows_per_cycle": 3.19991
+            },
+            "vp9": {
+              "cycles_per_screen": 224.99375,
+              "rows_per_cycle": 3.20009
+            }
+          }
+        },
+        "Cb": {
+          "valid_samples": 132783,
+          "available_percent": 57.632,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 1.12824,
+          "abs_max": 1.83059,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 135.0,
+              "rows_per_cycle": 2.66667
+            },
+            "vp9": {
+              "cycles_per_screen": 135.00625,
+              "rows_per_cycle": 2.66654
+            }
+          }
+        },
+        "Cr": {
+          "valid_samples": 132783,
+          "available_percent": 57.632,
+          "samples_ge_2": 1,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [
+            [
+              115,
+              200
+            ]
+          ],
+          "abs_p999": 0.61294,
+          "abs_max": 2.20471,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 135.01875,
+              "rows_per_cycle": 2.6663
+            },
+            "vp9": {
+              "cycles_per_screen": 134.9875,
+              "rows_per_cycle": 2.66691
+            }
+          }
+        },
+        "h264_abs_cb_alias_error": 0.00625,
+        "vp9_abs_cb_alias_error": 0.0
+      },
+      "end": {
+        "start_frame": 1500,
+        "frames": 299,
+        "Y": {
+          "valid_samples": 878882,
+          "available_percent": 95.365,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.77926,
+          "abs_max": 1.91304,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 180.0,
+              "rows_per_cycle": 4.0
+            },
+            "vp9": {
+              "cycles_per_screen": 179.9875,
+              "rows_per_cycle": 4.00028
+            }
+          }
+        },
+        "Cb": {
+          "valid_samples": 219444,
+          "available_percent": 95.245,
+          "samples_ge_2": 195,
+          "in_first_2_columns": 190,
+          "ge_2_elsewhere_xy": [
+            [
+              113,
+              177
+            ],
+            [
+              47,
+              178
+            ],
+            [
+              561,
+              186
+            ],
+            [
+              562,
+              186
+            ],
+            [
+              563,
+              186
+            ]
+          ],
+          "abs_p999": 1.88815,
+          "abs_max": 4.77926,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 180.0,
+              "rows_per_cycle": 2.0
+            },
+            "vp9": {
+              "cycles_per_screen": 180.0,
+              "rows_per_cycle": 2.0
+            }
+          }
+        },
+        "Cr": {
+          "valid_samples": 219444,
+          "available_percent": 95.245,
+          "samples_ge_2": 1,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [
+            [
+              264,
+              185
+            ]
+          ],
+          "abs_p999": 1.0,
+          "abs_max": 3.52007,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 180.0,
+              "rows_per_cycle": 2.0
+            },
+            "vp9": {
+              "cycles_per_screen": 180.0,
+              "rows_per_cycle": 2.0
+            }
+          }
+        },
+        "h264_abs_cb_alias_error": 0.0,
+        "vp9_abs_cb_alias_error": 0.0125
+      }
+    },
+    "10": {
+      "intro": {
+        "start_frame": 0,
+        "frames": 650,
+        "Y": {
+          "valid_samples": 722863,
+          "available_percent": 78.436,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.37077,
+          "abs_max": 0.59077,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 268.65,
+              "rows_per_cycle": 2.68007
+            },
+            "vp9": {
+              "cycles_per_screen": 268.6625,
+              "rows_per_cycle": 2.67994
+            }
+          }
+        },
+        "Cb": {
+          "valid_samples": 179322,
+          "available_percent": 77.831,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.43385,
+          "abs_max": 0.78615,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 91.38125,
+              "rows_per_cycle": 3.93954
+            },
+            "vp9": {
+              "cycles_per_screen": 91.35625,
+              "rows_per_cycle": 3.94062
+            }
+          }
+        },
+        "Cr": {
+          "valid_samples": 179322,
+          "available_percent": 77.831,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.40154,
+          "abs_max": 0.52538,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 91.3875,
+              "rows_per_cycle": 3.93927
+            },
+            "vp9": {
+              "cycles_per_screen": 5.4125,
+              "rows_per_cycle": 66.5127
+            }
+          }
+        },
+        "h264_abs_cb_alias_error": 0.03125,
+        "vp9_abs_cb_alias_error": 0.01875
+      },
+      "middle": {
+        "start_frame": 650,
+        "frames": 850,
+        "Y": {
+          "valid_samples": 479793,
+          "available_percent": 52.061,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.40353,
+          "abs_max": 1.09647,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 225.00625,
+              "rows_per_cycle": 3.19991
+            },
+            "vp9": {
+              "cycles_per_screen": 224.99375,
+              "rows_per_cycle": 3.20009
+            }
+          }
+        },
+        "Cb": {
+          "valid_samples": 119294,
+          "available_percent": 51.777,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.72588,
+          "abs_max": 1.34706,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 135.0,
+              "rows_per_cycle": 2.66667
+            },
+            "vp9": {
+              "cycles_per_screen": 135.00625,
+              "rows_per_cycle": 2.66654
+            }
+          }
+        },
+        "Cr": {
+          "valid_samples": 119294,
+          "available_percent": 51.777,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.42588,
+          "abs_max": 0.62706,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 135.01875,
+              "rows_per_cycle": 2.6663
+            },
+            "vp9": {
+              "cycles_per_screen": 134.98125,
+              "rows_per_cycle": 2.66704
+            }
+          }
+        },
+        "h264_abs_cb_alias_error": 0.00625,
+        "vp9_abs_cb_alias_error": 0.0
+      },
+      "end": {
+        "start_frame": 1500,
+        "frames": 299,
+        "Y": {
+          "valid_samples": 861018,
+          "available_percent": 93.426,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.75585,
+          "abs_max": 1.91304,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 180.0,
+              "rows_per_cycle": 4.0
+            },
+            "vp9": {
+              "cycles_per_screen": 179.9875,
+              "rows_per_cycle": 4.00028
+            }
+          }
+        },
+        "Cb": {
+          "valid_samples": 214619,
+          "available_percent": 93.151,
+          "samples_ge_2": 192,
+          "in_first_2_columns": 189,
+          "ge_2_elsewhere_xy": [
+            [
+              561,
+              186
+            ],
+            [
+              562,
+              186
+            ],
+            [
+              563,
+              186
+            ]
+          ],
+          "abs_p999": 1.87802,
+          "abs_max": 4.77926,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 180.0,
+              "rows_per_cycle": 2.0
+            },
+            "vp9": {
+              "cycles_per_screen": 180.0,
+              "rows_per_cycle": 2.0
+            }
+          }
+        },
+        "Cr": {
+          "valid_samples": 214619,
+          "available_percent": 93.151,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.96656,
+          "abs_max": 1.73244,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 180.0,
+              "rows_per_cycle": 2.0
+            },
+            "vp9": {
+              "cycles_per_screen": 180.0,
+              "rows_per_cycle": 2.0
+            }
+          }
+        },
+        "h264_abs_cb_alias_error": 0.0,
+        "vp9_abs_cb_alias_error": 0.0125
+      }
+    },
+    "16": {
+      "intro": {
+        "start_frame": 0,
+        "frames": 650,
+        "Y": {
+          "valid_samples": 677787,
+          "available_percent": 73.545,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.36,
+          "abs_max": 0.61231,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 268.65,
+              "rows_per_cycle": 2.68007
+            },
+            "vp9": {
+              "cycles_per_screen": 268.6625,
+              "rows_per_cycle": 2.67994
+            }
+          }
+        },
+        "Cb": {
+          "valid_samples": 168163,
+          "available_percent": 72.987,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.42462,
+          "abs_max": 0.60923,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 91.38125,
+              "rows_per_cycle": 3.93954
+            },
+            "vp9": {
+              "cycles_per_screen": 91.35625,
+              "rows_per_cycle": 3.94062
+            }
+          }
+        },
+        "Cr": {
+          "valid_samples": 168163,
+          "available_percent": 72.987,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.37077,
+          "abs_max": 0.52538,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 91.3875,
+              "rows_per_cycle": 3.93927
+            },
+            "vp9": {
+              "cycles_per_screen": 5.4125,
+              "rows_per_cycle": 66.5127
+            }
+          }
+        },
+        "h264_abs_cb_alias_error": 0.03125,
+        "vp9_abs_cb_alias_error": 0.01875
+      },
+      "middle": {
+        "start_frame": 650,
+        "frames": 850,
+        "Y": {
+          "valid_samples": 422701,
+          "available_percent": 45.866,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.32824,
+          "abs_max": 0.53765,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 225.00625,
+              "rows_per_cycle": 3.19991
+            },
+            "vp9": {
+              "cycles_per_screen": 224.99375,
+              "rows_per_cycle": 3.20009
+            }
+          }
+        },
+        "Cb": {
+          "valid_samples": 105207,
+          "available_percent": 45.663,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.45765,
+          "abs_max": 0.86824,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 135.0,
+              "rows_per_cycle": 2.66667
+            },
+            "vp9": {
+              "cycles_per_screen": 135.00625,
+              "rows_per_cycle": 2.66654
+            }
+          }
+        },
+        "Cr": {
+          "valid_samples": 105207,
+          "available_percent": 45.663,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.39647,
+          "abs_max": 0.57529,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 135.01875,
+              "rows_per_cycle": 2.6663
+            },
+            "vp9": {
+              "cycles_per_screen": 134.99375,
+              "rows_per_cycle": 2.66679
+            }
+          }
+        },
+        "h264_abs_cb_alias_error": 0.00625,
+        "vp9_abs_cb_alias_error": 0.0
+      },
+      "end": {
+        "start_frame": 1500,
+        "frames": 299,
+        "Y": {
+          "valid_samples": 842424,
+          "available_percent": 91.409,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.74247,
+          "abs_max": 1.91304,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 180.0,
+              "rows_per_cycle": 4.0
+            },
+            "vp9": {
+              "cycles_per_screen": 179.9875,
+              "rows_per_cycle": 4.00028
+            }
+          }
+        },
+        "Cb": {
+          "valid_samples": 209959,
+          "available_percent": 91.128,
+          "samples_ge_2": 190,
+          "in_first_2_columns": 190,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 1.88643,
+          "abs_max": 4.77926,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 180.0,
+              "rows_per_cycle": 2.0
+            },
+            "vp9": {
+              "cycles_per_screen": 180.0,
+              "rows_per_cycle": 2.0
+            }
+          }
+        },
+        "Cr": {
+          "valid_samples": 209959,
+          "available_percent": 91.128,
+          "samples_ge_2": 0,
+          "in_first_2_columns": 0,
+          "ge_2_elsewhere_xy": [],
+          "abs_p999": 0.89632,
+          "abs_max": 1.66221,
+          "row_spectrum": {
+            "h264": {
+              "cycles_per_screen": 180.0,
+              "rows_per_cycle": 2.0
+            },
+            "vp9": {
+              "cycles_per_screen": 180.0,
+              "rows_per_cycle": 2.0
+            }
+          }
+        },
+        "h264_abs_cb_alias_error": 0.0,
+        "vp9_abs_cb_alias_error": 0.0125
+      }
+    }
+  },
+  "blank_control": {
+    "start_frame": 0,
+    "frames": 13,
+    "max_y_h264": 40,
+    "max_y_vp9": 38,
+    "Y": {
+      "valid_samples": 921600,
+      "available_percent": 100.0,
+      "samples_ge_2": 2,
+      "in_first_2_columns": 0,
+      "ge_2_elsewhere_xy": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "abs_p999": 1.0,
+      "abs_max": 2.0
+    },
+    "Cb": {
+      "valid_samples": 230400,
+      "available_percent": 100.0,
+      "samples_ge_2": 0,
+      "in_first_2_columns": 0,
+      "ge_2_elsewhere_xy": [],
+      "abs_p999": 1.0,
+      "abs_max": 1.07692
+    },
+    "Cr": {
+      "valid_samples": 230400,
+      "available_percent": 100.0,
+      "samples_ge_2": 0,
+      "in_first_2_columns": 0,
+      "ge_2_elsewhere_xy": [],
+      "abs_p999": 1.0,
+      "abs_max": 1.0
+    }
+  }
+}

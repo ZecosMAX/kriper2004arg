@@ -1,0 +1,32 @@
+{
+  "checked": "2026-12-17",
+  "results": [
+    {
+      "id": "mPEs-TdmdQk",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DmPEs-TdmdQk",
+      "status": 200,
+      "title": "конец",
+      "author": "kriper2004 live"
+    },
+    {
+      "id": "88xxxxXXXXX",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D88xxxxXXXXX",
+      "status": 400
+    },
+    {
+      "id": "XXXXXxxxx88",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXXXXXxxxx88",
+      "status": 404
+    },
+    {
+      "id": "qqpppprrrrr",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dqqpppprrrrr",
+      "status": 400
+    },
+    {
+      "id": "rrrrrppppqq",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Drrrrrppppqq",
+      "status": 400
+    }
+  ]
+}

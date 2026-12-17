@@ -1,0 +1,72 @@
+{
+  "checked": "2026-12-17",
+  "results": [
+    {
+      "id": "mPEs-TdmdQk",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DmPEs-TdmdQk",
+      "status": 200,
+      "title": "конец",
+      "author": "kriper2004 live"
+    },
+    {
+      "id": "34aemD1GkDf",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D34aemD1GkDf",
+      "status": 400
+    },
+    {
+      "id": "025dawoTulY",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D025dawoTulY",
+      "status": 404
+    },
+    {
+      "id": "2c16CagGWsS",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D2c16CagGWsS",
+      "status": 400
+    },
+    {
+      "id": "a09fp9epJ7D",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Da09fp9epJ7D",
+      "status": 400
+    },
+    {
+      "id": "2c16CagIWs3",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D2c16CagIWs3",
+      "status": 400
+    },
+    {
+      "id": "a09fp9e4J7A",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Da09fp9e4J7A",
+      "status": 404
+    },
+    {
+      "id": "55eaFToNh9P",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D55eaFToNh9P",
+      "status": 400
+    },
+    {
+      "id": "d1c7Fu1gxqN",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dd1c7Fu1gxqN",
+      "status": 400
+    },
+    {
+      "id": "d402qGF0b3w",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dd402qGF0b3w",
+      "status": 404
+    },
+    {
+      "id": "c26dWLCIdXs",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dc26dWLCIdXs",
+      "status": 404
+    },
+    {
+      "id": "ab1ftN5G96Z",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dab1ftN5G96Z",
+      "status": 400
+    },
+    {
+      "id": "9c9fH7iTD6f",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D9c9fH7iTD6f",
+      "status": 400
+    }
+  ]
+}

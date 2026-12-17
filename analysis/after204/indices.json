@@ -1,0 +1,92 @@
+{
+  "checked": "2026-12-17",
+  "sequence": [
+    10,
+    5,
+    10
+  ],
+  "first": "a666COLMrsM",
+  "methods": {
+    "both_selected_capital": "a666ColmrSm",
+    "both_selected_swap": "a666cOLMrSM",
+    "both_rest_capital": "A666cOLMRsM",
+    "both_rest_swap": "A666ColmRsm",
+    "twice_cancels_selected_capital": "a666Colmrsm",
+    "twice_cancels_selected_swap": "a666cOLMrsM",
+    "twice_cancels_rest_capital": "A666cOLMRSM",
+    "twice_cancels_rest_swap": "A666ColmRSm",
+    "clock_selected_capital": "a666colmrSm",
+    "clock_selected_swap": "a666COLMrSM",
+    "clock_rest_capital": "A666COLMRsM",
+    "clock_rest_swap": "A666colmRsm"
+  },
+  "results": [
+    {
+      "id": "mPEs-TdmdQk",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DmPEs-TdmdQk",
+      "status": 200,
+      "title": "конец",
+      "author": "kriper2004 live"
+    },
+    {
+      "id": "a666ColmrSm",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Da666ColmrSm",
+      "status": 400
+    },
+    {
+      "id": "a666cOLMrSM",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Da666cOLMrSM",
+      "status": 404
+    },
+    {
+      "id": "A666cOLMRsM",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DA666cOLMRsM",
+      "status": 404
+    },
+    {
+      "id": "A666ColmRsm",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DA666ColmRsm",
+      "status": 400
+    },
+    {
+      "id": "a666Colmrsm",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Da666Colmrsm",
+      "status": 400
+    },
+    {
+      "id": "a666cOLMrsM",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Da666cOLMrsM",
+      "status": 404
+    },
+    {
+      "id": "A666cOLMRSM",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DA666cOLMRSM",
+      "status": 404
+    },
+    {
+      "id": "A666ColmRSm",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DA666ColmRSm",
+      "status": 400
+    },
+    {
+      "id": "a666colmrSm",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Da666colmrSm",
+      "status": 400
+    },
+    {
+      "id": "a666COLMrSM",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Da666COLMrSM",
+      "status": 404
+    },
+    {
+      "id": "A666COLMRsM",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DA666COLMRsM",
+      "status": 404
+    },
+    {
+      "id": "A666colmRsm",
+      "endpoint": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DA666colmRsm",
+      "status": 400
+    }
+  ]
+}

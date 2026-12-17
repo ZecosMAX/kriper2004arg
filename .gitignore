@@ -1,0 +1,23 @@
+# Локальные копии отчётов с иллюстрациями в Base64
+/Kriper.html
+/analysis/**/*.html
+!/analysis/letters176/panel.html
+
+# Неопубликованные черновики
+/analysis/letters176/2ch-post.txt
+
+# Рабочие файлы и исходные потоки
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.mp4
+*.webm
+*.m4a
+*.wav
+*.opus
+*.zip
+/.map-data/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,22 @@
+{
+  "h264-rsa": {
+    "background_pixels": 541868,
+    "max_background_change": 10,
+    "dark_and_bright": 0
+  },
+  "h264-end": {
+    "background_pixels": 878851,
+    "max_background_change": 9,
+    "dark_and_bright": 0
+  },
+  "vp9-rsa": {
+    "background_pixels": 541266,
+    "max_background_change": 17,
+    "dark_and_bright": 0
+  },
+  "vp9-end": {
+    "background_pixels": 878869,
+    "max_background_change": 8,
+    "dark_and_bright": 0
+  }
+}

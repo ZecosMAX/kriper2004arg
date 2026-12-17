@@ -1,0 +1,1013 @@
+{
+  "mid": {
+    "correlation": [
+      {
+        "start6": 28.0,
+        "start7": 5.184417,
+        "correlation": -0.09584
+      },
+      {
+        "start6": 22.0,
+        "start7": 24.835167,
+        "correlation": -0.08216
+      },
+      {
+        "start6": 19.0,
+        "start7": 4.87825,
+        "correlation": -0.08179
+      },
+      {
+        "start6": 27.0,
+        "start7": 4.09375,
+        "correlation": 0.08121
+      },
+      {
+        "start6": 23.0,
+        "start7": 25.833333,
+        "correlation": -0.07436
+      },
+      {
+        "start6": 13.0,
+        "start7": 4.715583,
+        "correlation": -0.07167
+      },
+      {
+        "start6": 18.0,
+        "start7": 3.881583,
+        "correlation": -0.06877
+      },
+      {
+        "start6": 15.0,
+        "start7": 4.7335,
+        "correlation": 0.06812
+      },
+      {
+        "start6": 12.0,
+        "start7": 3.714333,
+        "correlation": 0.06795
+      },
+      {
+        "start6": 4.0,
+        "start7": 4.918917,
+        "correlation": 0.06463
+      },
+      {
+        "start6": 0.0,
+        "start7": 4.743,
+        "correlation": -0.06212
+      },
+      {
+        "start6": 3.0,
+        "start7": 3.93075,
+        "correlation": 0.06178
+      },
+      {
+        "start6": 2.0,
+        "start7": 30.7405,
+        "correlation": 0.05994
+      },
+      {
+        "start6": 10.0,
+        "start7": 16.159417,
+        "correlation": -0.0574
+      },
+      {
+        "start6": 11.0,
+        "start7": 17.0465,
+        "correlation": 0.05733
+      },
+      {
+        "start6": 25.0,
+        "start7": 16.0955,
+        "correlation": -0.05719
+      },
+      {
+        "start6": 5.0,
+        "start7": 3.93025,
+        "correlation": 0.05715
+      },
+      {
+        "start6": 14.0,
+        "start7": 3.731833,
+        "correlation": 0.05567
+      },
+      {
+        "start6": 26.0,
+        "start7": 17.004083,
+        "correlation": -0.05411
+      },
+      {
+        "start6": 1.0,
+        "start7": 29.682167,
+        "correlation": 0.04787
+      },
+      {
+        "start6": 21.0,
+        "start7": 4.979417,
+        "correlation": -0.04703
+      },
+      {
+        "start6": 8.0,
+        "start7": 14.76675,
+        "correlation": -0.04683
+      },
+      {
+        "start6": 6.0,
+        "start7": 28.255083,
+        "correlation": -0.04492
+      },
+      {
+        "start6": 9.0,
+        "start7": 52.115167,
+        "correlation": -0.0448
+      },
+      {
+        "start6": 17.0,
+        "start7": 37.773417,
+        "correlation": 0.04374
+      },
+      {
+        "start6": 16.0,
+        "start7": 54.1525,
+        "correlation": -0.04178
+      },
+      {
+        "start6": 7.0,
+        "start7": 20.412,
+        "correlation": -0.04167
+      },
+      {
+        "start6": 20.0,
+        "start7": 26.817833,
+        "correlation": -0.04126
+      },
+      {
+        "start6": 24.0,
+        "start7": 16.273583,
+        "correlation": -0.03667
+      }
+    ],
+    "similarity": [
+      {
+        "pitch_semitones": 7,
+        "speed": 1.49831,
+        "start6": 15.5,
+        "start7": 20.8,
+        "score": 0.26762
+      },
+      {
+        "pitch_semitones": 8,
+        "speed": 1.5874,
+        "start6": 15.25,
+        "start7": 20.75,
+        "score": 0.26074
+      },
+      {
+        "pitch_semitones": 7,
+        "speed": 1.0,
+        "start6": 15.5,
+        "start7": 20.5,
+        "score": 0.25656
+      },
+      {
+        "pitch_semitones": -2,
+        "speed": 1.0,
+        "start6": 15.0,
+        "start7": 32.0,
+        "score": 0.24924
+      },
+      {
+        "pitch_semitones": 8,
+        "speed": 1.0,
+        "start6": 18.75,
+        "start7": 20.5,
+        "score": 0.24893
+      },
+      {
+        "pitch_semitones": -11,
+        "speed": 1.0,
+        "start6": 0.5,
+        "start7": 7.9,
+        "score": 0.24796
+      },
+      {
+        "pitch_semitones": -9,
+        "speed": 1.0,
+        "start6": 19.5,
+        "start7": 26.55,
+        "score": 0.24311
+      },
+      {
+        "pitch_semitones": 1,
+        "speed": 1.05946,
+        "start6": 9.0,
+        "start7": 49.2,
+        "score": 0.24209
+      },
+      {
+        "pitch_semitones": -6,
+        "speed": 1.0,
+        "start6": 18.0,
+        "start7": 9.85,
+        "score": 0.24041
+      },
+      {
+        "pitch_semitones": 6,
+        "speed": 1.41421,
+        "start6": 14.75,
+        "start7": 32.4,
+        "score": 0.23923
+      },
+      {
+        "pitch_semitones": -4,
+        "speed": 1.0,
+        "start6": 18.5,
+        "start7": 52.6,
+        "score": 0.2379
+      },
+      {
+        "pitch_semitones": -2,
+        "speed": 0.8909,
+        "start6": 15.0,
+        "start7": 31.65,
+        "score": 0.23771
+      },
+      {
+        "pitch_semitones": 0,
+        "speed": 1.0,
+        "start6": 17.75,
+        "start7": 4.05,
+        "score": 0.2373
+      },
+      {
+        "pitch_semitones": 1,
+        "speed": 1.0,
+        "start6": 9.0,
+        "start7": 49.15,
+        "score": 0.23481
+      },
+      {
+        "pitch_semitones": -11,
+        "speed": 0.52973,
+        "start6": 0.75,
+        "start7": 7.0,
+        "score": 0.23405
+      },
+      {
+        "pitch_semitones": 10,
+        "speed": 1.7818,
+        "start6": 15.0,
+        "start7": 32.05,
+        "score": 0.23276
+      },
+      {
+        "pitch_semitones": -1,
+        "speed": 1.0,
+        "start6": 15.75,
+        "start7": 31.5,
+        "score": 0.23143
+      },
+      {
+        "pitch_semitones": 12,
+        "speed": 2.0,
+        "start6": 18.25,
+        "start7": 5.45,
+        "score": 0.22761
+      },
+      {
+        "pitch_semitones": -6,
+        "speed": 0.70711,
+        "start6": 18.0,
+        "start7": 8.85,
+        "score": 0.22559
+      },
+      {
+        "pitch_semitones": -1,
+        "speed": 0.94387,
+        "start6": 21.25,
+        "start7": 54.7,
+        "score": 0.22483
+      },
+      {
+        "pitch_semitones": 6,
+        "speed": 1.0,
+        "start6": 18.5,
+        "start7": 10.35,
+        "score": 0.22296
+      },
+      {
+        "pitch_semitones": 5,
+        "speed": 1.33484,
+        "start6": 0.0,
+        "start7": 9.65,
+        "score": 0.2228
+      },
+      {
+        "pitch_semitones": 10,
+        "speed": 1.0,
+        "start6": 0.0,
+        "start7": 32.35,
+        "score": 0.22279
+      },
+      {
+        "pitch_semitones": -4,
+        "speed": 0.7937,
+        "start6": 0.0,
+        "start7": 52.7,
+        "score": 0.22272
+      },
+      {
+        "pitch_semitones": 5,
+        "speed": 1.0,
+        "start6": 0.25,
+        "start7": 10.0,
+        "score": 0.22167
+      },
+      {
+        "pitch_semitones": -5,
+        "speed": 1.0,
+        "start6": 10.5,
+        "start7": 56.75,
+        "score": 0.22155
+      },
+      {
+        "pitch_semitones": -10,
+        "speed": 1.0,
+        "start6": 9.0,
+        "start7": 53.45,
+        "score": 0.22105
+      },
+      {
+        "pitch_semitones": -8,
+        "speed": 1.0,
+        "start6": 15.75,
+        "start7": 7.55,
+        "score": 0.22057
+      },
+      {
+        "pitch_semitones": -5,
+        "speed": 0.74915,
+        "start6": 15.5,
+        "start7": 19.55,
+        "score": 0.21892
+      },
+      {
+        "pitch_semitones": 9,
+        "speed": 1.68179,
+        "start6": 15.0,
+        "start7": 32.05,
+        "score": 0.21713
+      },
+      {
+        "pitch_semitones": 2,
+        "speed": 1.12246,
+        "start6": 6.75,
+        "start7": 14.95,
+        "score": 0.21671
+      },
+      {
+        "pitch_semitones": 2,
+        "speed": 1.0,
+        "start6": 15.0,
+        "start7": 30.75,
+        "score": 0.21615
+      },
+      {
+        "pitch_semitones": -10,
+        "speed": 0.56123,
+        "start6": 18.25,
+        "start7": 30.2,
+        "score": 0.21214
+      },
+      {
+        "pitch_semitones": 11,
+        "speed": 1.88775,
+        "start6": 15.25,
+        "start7": 32.25,
+        "score": 0.21174
+      },
+      {
+        "pitch_semitones": -7,
+        "speed": 1.0,
+        "start6": 0.25,
+        "start7": 22.25,
+        "score": 0.21144
+      },
+      {
+        "pitch_semitones": 12,
+        "speed": 1.0,
+        "start6": 15.0,
+        "start7": 7.8,
+        "score": 0.20815
+      },
+      {
+        "pitch_semitones": -3,
+        "speed": 1.0,
+        "start6": 24.0,
+        "start7": 44.35,
+        "score": 0.20556
+      },
+      {
+        "pitch_semitones": -12,
+        "speed": 1.0,
+        "start6": 21.25,
+        "start7": 56.2,
+        "score": 0.20322
+      },
+      {
+        "pitch_semitones": -9,
+        "speed": 0.5946,
+        "start6": 12.0,
+        "start7": 0.6,
+        "score": 0.20317
+      },
+      {
+        "pitch_semitones": -3,
+        "speed": 0.8409,
+        "start6": 6.25,
+        "start7": 44.1,
+        "score": 0.20114
+      },
+      {
+        "pitch_semitones": -7,
+        "speed": 0.66742,
+        "start6": 0.25,
+        "start7": 21.05,
+        "score": 0.19856
+      },
+      {
+        "pitch_semitones": 3,
+        "speed": 1.0,
+        "start6": 19.25,
+        "start7": 0.05,
+        "score": 0.19808
+      },
+      {
+        "pitch_semitones": 4,
+        "speed": 1.25992,
+        "start6": 17.75,
+        "start7": 12.65,
+        "score": 0.19736
+      },
+      {
+        "pitch_semitones": 11,
+        "speed": 1.0,
+        "start6": 14.75,
+        "start7": 31.5,
+        "score": 0.19499
+      },
+      {
+        "pitch_semitones": 9,
+        "speed": 1.0,
+        "start6": 15.0,
+        "start7": 30.75,
+        "score": 0.19298
+      },
+      {
+        "pitch_semitones": 4,
+        "speed": 1.0,
+        "start6": 10.5,
+        "start7": 15.65,
+        "score": 0.19294
+      },
+      {
+        "pitch_semitones": 3,
+        "speed": 1.18921,
+        "start6": 19.75,
+        "start7": 26.65,
+        "score": 0.19267
+      },
+      {
+        "pitch_semitones": -8,
+        "speed": 0.62996,
+        "start6": 16.0,
+        "start7": 7.55,
+        "score": 0.18935
+      },
+      {
+        "pitch_semitones": -12,
+        "speed": 0.5,
+        "start6": 3.0,
+        "start7": 3.85,
+        "score": 0.17696
+      }
+    ]
+  },
+  "control_injected_6_into_7_at_10s_plus_3_semitones": [
+    {
+      "pitch_semitones": 3,
+      "speed": 1.18921,
+      "start6": 0.25,
+      "start7": 10.2,
+      "score": 0.72443
+    },
+    {
+      "pitch_semitones": 3,
+      "speed": 1.0,
+      "start6": 0.25,
+      "start7": 10.05,
+      "score": 0.33363
+    },
+    {
+      "pitch_semitones": 4,
+      "speed": 1.25992,
+      "start6": 0.0,
+      "start7": 10.05,
+      "score": 0.27312
+    }
+  ],
+  "side": {
+    "correlation": [
+      {
+        "start6": 4.0,
+        "start7": 4.922083,
+        "correlation": -0.08068
+      },
+      {
+        "start6": 3.0,
+        "start7": 3.922083,
+        "correlation": -0.07858
+      },
+      {
+        "start6": 17.0,
+        "start7": 25.884,
+        "correlation": -0.06357
+      },
+      {
+        "start6": 13.0,
+        "start7": 48.798667,
+        "correlation": -0.06294
+      },
+      {
+        "start6": 25.0,
+        "start7": 32.9015,
+        "correlation": -0.05998
+      },
+      {
+        "start6": 12.0,
+        "start7": 26.053583,
+        "correlation": -0.05885
+      },
+      {
+        "start6": 2.0,
+        "start7": 30.549,
+        "correlation": -0.0577
+      },
+      {
+        "start6": 18.0,
+        "start7": 26.372167,
+        "correlation": 0.05623
+      },
+      {
+        "start6": 28.0,
+        "start7": 27.187917,
+        "correlation": -0.05541
+      },
+      {
+        "start6": 14.0,
+        "start7": 25.82275,
+        "correlation": 0.05502
+      },
+      {
+        "start6": 22.0,
+        "start7": 25.087417,
+        "correlation": -0.05456
+      },
+      {
+        "start6": 16.0,
+        "start7": 29.65025,
+        "correlation": 0.0542
+      },
+      {
+        "start6": 15.0,
+        "start7": 26.821167,
+        "correlation": 0.05371
+      },
+      {
+        "start6": 5.0,
+        "start7": 4.121833,
+        "correlation": 0.05311
+      },
+      {
+        "start6": 11.0,
+        "start7": 33.122583,
+        "correlation": 0.05268
+      },
+      {
+        "start6": 21.0,
+        "start7": 33.15675,
+        "correlation": -0.05252
+      },
+      {
+        "start6": 10.0,
+        "start7": 32.7835,
+        "correlation": -0.05226
+      },
+      {
+        "start6": 27.0,
+        "start7": 26.034833,
+        "correlation": 0.05174
+      },
+      {
+        "start6": 26.0,
+        "start7": 42.71825,
+        "correlation": 0.05129
+      },
+      {
+        "start6": 23.0,
+        "start7": 26.085667,
+        "correlation": -0.0494
+      },
+      {
+        "start6": 19.0,
+        "start7": 26.784667,
+        "correlation": 0.04938
+      },
+      {
+        "start6": 7.0,
+        "start7": 19.951,
+        "correlation": 0.04682
+      },
+      {
+        "start6": 0.0,
+        "start7": 5.238167,
+        "correlation": 0.0461
+      },
+      {
+        "start6": 24.0,
+        "start7": 21.580083,
+        "correlation": -0.04566
+      },
+      {
+        "start6": 20.0,
+        "start7": 50.234583,
+        "correlation": 0.04194
+      },
+      {
+        "start6": 9.0,
+        "start7": 43.091167,
+        "correlation": -0.04131
+      },
+      {
+        "start6": 8.0,
+        "start7": 51.059583,
+        "correlation": 0.04052
+      },
+      {
+        "start6": 6.0,
+        "start7": 27.438083,
+        "correlation": -0.04035
+      },
+      {
+        "start6": 1.0,
+        "start7": 29.514167,
+        "correlation": 0.03685
+      }
+    ],
+    "similarity": [
+      {
+        "pitch_semitones": 10,
+        "speed": 1.7818,
+        "start6": 0.0,
+        "start7": 32.45,
+        "score": 0.31634
+      },
+      {
+        "pitch_semitones": 12,
+        "speed": 2.0,
+        "start6": 0.25,
+        "start7": 32.4,
+        "score": 0.31632
+      },
+      {
+        "pitch_semitones": 11,
+        "speed": 1.88775,
+        "start6": 0.25,
+        "start7": 32.05,
+        "score": 0.31386
+      },
+      {
+        "pitch_semitones": -2,
+        "speed": 1.0,
+        "start6": 0.0,
+        "start7": 32.1,
+        "score": 0.31164
+      },
+      {
+        "pitch_semitones": 10,
+        "speed": 1.0,
+        "start6": 0.0,
+        "start7": 32.05,
+        "score": 0.3059
+      },
+      {
+        "pitch_semitones": 11,
+        "speed": 1.0,
+        "start6": 0.25,
+        "start7": 31.7,
+        "score": 0.29212
+      },
+      {
+        "pitch_semitones": 12,
+        "speed": 1.0,
+        "start6": 0.0,
+        "start7": 31.5,
+        "score": 0.28214
+      },
+      {
+        "pitch_semitones": -2,
+        "speed": 0.8909,
+        "start6": 0.0,
+        "start7": 31.65,
+        "score": 0.28012
+      },
+      {
+        "pitch_semitones": 6,
+        "speed": 1.41421,
+        "start6": 0.0,
+        "start7": 33.0,
+        "score": 0.2783
+      },
+      {
+        "pitch_semitones": -1,
+        "speed": 1.0,
+        "start6": 0.25,
+        "start7": 31.7,
+        "score": 0.2744
+      },
+      {
+        "pitch_semitones": 1,
+        "speed": 1.05946,
+        "start6": 25.0,
+        "start7": 50.75,
+        "score": 0.26797
+      },
+      {
+        "pitch_semitones": 6,
+        "speed": 1.0,
+        "start6": 0.0,
+        "start7": 32.15,
+        "score": 0.2666
+      },
+      {
+        "pitch_semitones": 1,
+        "speed": 1.0,
+        "start6": 25.0,
+        "start7": 50.75,
+        "score": 0.26581
+      },
+      {
+        "pitch_semitones": 9,
+        "speed": 1.68179,
+        "start6": 0.0,
+        "start7": 0.0,
+        "score": 0.26378
+      },
+      {
+        "pitch_semitones": -1,
+        "speed": 0.94387,
+        "start6": 0.25,
+        "start7": 31.6,
+        "score": 0.2632
+      },
+      {
+        "pitch_semitones": 2,
+        "speed": 1.0,
+        "start6": 0.0,
+        "start7": 31.8,
+        "score": 0.26305
+      },
+      {
+        "pitch_semitones": 2,
+        "speed": 1.12246,
+        "start6": 0.0,
+        "start7": 32.0,
+        "score": 0.26282
+      },
+      {
+        "pitch_semitones": 8,
+        "speed": 1.5874,
+        "start6": 4.0,
+        "start7": 21.45,
+        "score": 0.25506
+      },
+      {
+        "pitch_semitones": 0,
+        "speed": 1.0,
+        "start6": 0.0,
+        "start7": 31.15,
+        "score": 0.25294
+      },
+      {
+        "pitch_semitones": -10,
+        "speed": 1.0,
+        "start6": 0.25,
+        "start7": 0.0,
+        "score": 0.24843
+      },
+      {
+        "pitch_semitones": 7,
+        "speed": 1.49831,
+        "start6": 0.0,
+        "start7": 32.7,
+        "score": 0.2462
+      },
+      {
+        "pitch_semitones": 8,
+        "speed": 1.0,
+        "start6": 4.0,
+        "start7": 20.95,
+        "score": 0.24612
+      },
+      {
+        "pitch_semitones": 3,
+        "speed": 1.18921,
+        "start6": 0.0,
+        "start7": 31.65,
+        "score": 0.2418
+      },
+      {
+        "pitch_semitones": -11,
+        "speed": 1.0,
+        "start6": 0.75,
+        "start7": 8.9,
+        "score": 0.23486
+      },
+      {
+        "pitch_semitones": 9,
+        "speed": 1.0,
+        "start6": 0.0,
+        "start7": 31.65,
+        "score": 0.23463
+      },
+      {
+        "pitch_semitones": -4,
+        "speed": 1.0,
+        "start6": 6.75,
+        "start7": 23.35,
+        "score": 0.23341
+      },
+      {
+        "pitch_semitones": -11,
+        "speed": 0.52973,
+        "start6": 15.0,
+        "start7": 5.1,
+        "score": 0.2327
+      },
+      {
+        "pitch_semitones": 5,
+        "speed": 1.33484,
+        "start6": 15.0,
+        "start7": 10.65,
+        "score": 0.23261
+      },
+      {
+        "pitch_semitones": 7,
+        "speed": 1.0,
+        "start6": 0.25,
+        "start7": 32.6,
+        "score": 0.23061
+      },
+      {
+        "pitch_semitones": -3,
+        "speed": 1.0,
+        "start6": 23.75,
+        "start7": 44.35,
+        "score": 0.22865
+      },
+      {
+        "pitch_semitones": -9,
+        "speed": 1.0,
+        "start6": 0.25,
+        "start7": 0.0,
+        "score": 0.22837
+      },
+      {
+        "pitch_semitones": -4,
+        "speed": 0.7937,
+        "start6": 0.0,
+        "start7": 18.35,
+        "score": 0.22692
+      },
+      {
+        "pitch_semitones": 5,
+        "speed": 1.0,
+        "start6": 15.0,
+        "start7": 10.2,
+        "score": 0.22353
+      },
+      {
+        "pitch_semitones": 3,
+        "speed": 1.0,
+        "start6": 0.0,
+        "start7": 31.2,
+        "score": 0.22164
+      },
+      {
+        "pitch_semitones": -9,
+        "speed": 0.5946,
+        "start6": 11.75,
+        "start7": 0.25,
+        "score": 0.21707
+      },
+      {
+        "pitch_semitones": -6,
+        "speed": 1.0,
+        "start6": 0.0,
+        "start7": 31.7,
+        "score": 0.21702
+      },
+      {
+        "pitch_semitones": 4,
+        "speed": 1.25992,
+        "start6": 23.5,
+        "start7": 28.2,
+        "score": 0.21395
+      },
+      {
+        "pitch_semitones": -7,
+        "speed": 0.66742,
+        "start6": 2.0,
+        "start7": 8.05,
+        "score": 0.20879
+      },
+      {
+        "pitch_semitones": -7,
+        "speed": 1.0,
+        "start6": 9.0,
+        "start7": 49.2,
+        "score": 0.2066
+      },
+      {
+        "pitch_semitones": -3,
+        "speed": 0.8409,
+        "start6": 24.0,
+        "start7": 44.15,
+        "score": 0.20415
+      },
+      {
+        "pitch_semitones": -12,
+        "speed": 1.0,
+        "start6": 0.0,
+        "start7": 32.15,
+        "score": 0.20285
+      },
+      {
+        "pitch_semitones": -8,
+        "speed": 1.0,
+        "start6": 16.0,
+        "start7": 7.85,
+        "score": 0.19727
+      },
+      {
+        "pitch_semitones": -6,
+        "speed": 0.70711,
+        "start6": 2.5,
+        "start7": 8.8,
+        "score": 0.19636
+      },
+      {
+        "pitch_semitones": -10,
+        "speed": 0.56123,
+        "start6": 24.25,
+        "start7": 53.0,
+        "score": 0.19613
+      },
+      {
+        "pitch_semitones": -5,
+        "speed": 1.0,
+        "start6": 6.75,
+        "start7": 23.4,
+        "score": 0.19393
+      },
+      {
+        "pitch_semitones": -5,
+        "speed": 0.74915,
+        "start6": 10.5,
+        "start7": 55.8,
+        "score": 0.19122
+      },
+      {
+        "pitch_semitones": 4,
+        "speed": 1.0,
+        "start6": 0.0,
+        "start7": 7.05,
+        "score": 0.18774
+      },
+      {
+        "pitch_semitones": -8,
+        "speed": 0.62996,
+        "start6": 1.0,
+        "start7": 6.3,
+        "score": 0.17267
+      },
+      {
+        "pitch_semitones": -12,
+        "speed": 0.5,
+        "start6": 0.5,
+        "start7": 6.55,
+        "score": 0.14421
+      }
+    ]
+  }
+}

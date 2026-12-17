@@ -1,0 +1,520 @@
+{
+  "source": "https://t.me/kripershifer",
+  "checked": "2026-12-17",
+  "display_zone": "UTC+03:00",
+  "range_checked": [
+    1,
+    6679
+  ],
+  "public_widgets": 6647,
+  "with_text": 6259,
+  "no_widget": [
+    25,
+    303,
+    1291,
+    1758,
+    1959,
+    2116,
+    2137,
+    3168,
+    3169,
+    3170,
+    3505,
+    4639,
+    5273,
+    5283,
+    5284,
+    5286,
+    5335,
+    5375,
+    5584,
+    5595,
+    5596,
+    5606,
+    5686,
+    5782,
+    5953,
+    5954,
+    5955,
+    5956,
+    6525,
+    6605,
+    6606,
+    6675
+  ],
+  "method": "Поиск точного ID с учётом регистра в собственном тексте и ссылках сообщения. Вложения проверены выборочно. Для групп медиа Telegram может вернуть одну публикацию по нескольким номерам.",
+  "hits": {
+    "nZTLI2PK0fE": [
+      4503,
+      4521,
+      4529,
+      4941,
+      6450
+    ],
+    "fE8t0TVPiq0": [
+      4521,
+      4664,
+      4681,
+      4685
+    ],
+    "aZF9-KtOEZM": [
+      4709,
+      4732
+    ],
+    "EB-1yVMK5l8": [
+      5176,
+      5194
+    ],
+    "EpVLMRupVRE": [
+      5140,
+      5142,
+      5145,
+      5151
+    ],
+    "mPEs-TdmdQk": [
+      5187,
+      5220
+    ]
+  },
+  "sources": [
+    {
+      "number": 1,
+      "posted_msk": "2026-12-16T19:50:08+03:00",
+      "url": "https://t.me/kripershifer/1?embed=1&mode=tme",
+      "photo": false
+    },
+    {
+      "number": 2133,
+      "posted_msk": "2026-12-16T22:04:56+03:00",
+      "url": "https://t.me/kripershifer/2133?embed=1&mode=tme",
+      "photo": false,
+      "excerpt": "«Половина меня» может указывать на приставку «квази-», то есть «мнимый». Другой ход — квазичастицы звука, фононы. Этот вариант объясняет странную фразу о незримых спутниках, но не устанавливает нужную букву."
+    },
+    {
+      "number": 3337,
+      "posted_msk": "2026-12-16T23:03:14+03:00",
+      "url": "https://t.me/kripershifer/3337?embed=1&mode=tme",
+      "photo": false,
+      "excerpt": "Есть даже альтернативная пара. • Thanks → a. • Квази-модо → квазичастицы звука → Фононы. • Ф и A тоже находятся на одной клавише. Впрочем, французская версия мне нравится больше."
+    },
+    {
+      "number": 4503,
+      "posted_msk": "2026-12-16T23:54:50+03:00",
+      "url": "https://t.me/kripershifer/4503?embed=1&mode=tme",
+      "photo": false,
+      "text": "https://www.youtube.com/watch?v=nZTLI2PK0fE что это!?!?!?"
+    },
+    {
+      "number": 4521,
+      "posted_msk": "2026-12-16T23:55:59+03:00",
+      "url": "https://t.me/kripershifer/4521?embed=1&mode=tme",
+      "photo": false,
+      "excerpt": "решение - fE8t0TVPiq0 (первые буквы стран, высота флага задаёт регистр)",
+      "source_comment": "https://www.youtube.com/watch?v=nZTLI2PK0fE&lc=UgyWeSWQCde9cNwm0Qx4AaABAg"
+    },
+    {
+      "number": 4529,
+      "posted_msk": "2026-12-16T23:56:14+03:00",
+      "url": "https://t.me/kripershifer/4529?embed=1&mode=tme",
+      "photo": false
+    },
+    {
+      "number": 4651,
+      "posted_msk": "2026-12-17T00:02:03+03:00",
+      "url": "https://t.me/kripershifer/4651?embed=1&mode=tme",
+      "photo": true
+    },
+    {
+      "number": 4664,
+      "posted_msk": "2026-12-17T00:02:42+03:00",
+      "url": "https://t.me/kripershifer/4664?embed=1&mode=tme",
+      "photo": false,
+      "text": "https://www.youtube.com/watch?v=fE8t0TVPiq0"
+    },
+    {
+      "number": 4681,
+      "posted_msk": "2026-12-17T00:03:17+03:00",
+      "url": "https://t.me/kripershifer/4681?embed=1&mode=tme",
+      "photo": false
+    },
+    {
+      "number": 4686,
+      "posted_msk": "2026-12-17T00:03:29+03:00",
+      "url": "https://t.me/kripershifer/4686?embed=1&mode=tme",
+      "photo": false,
+      "reply_to": "4684",
+      "text": "в комментах там было"
+    },
+    {
+      "number": 4694,
+      "posted_msk": "2026-12-17T00:03:51+03:00",
+      "url": "https://t.me/kripershifer/4694?embed=1&mode=tme",
+      "photo": true
+    },
+    {
+      "number": 4709,
+      "posted_msk": "2026-12-17T00:04:35+03:00",
+      "url": "https://t.me/kripershifer/4709?embed=1&mode=tme",
+      "photo": false,
+      "text": "https://youtube.com/watch?v=aZF9-KtOEZM"
+    },
+    {
+      "number": 4783,
+      "posted_msk": "2026-12-17T00:08:00+03:00",
+      "url": "https://t.me/kripershifer/4783?embed=1&mode=tme",
+      "photo": true
+    },
+    {
+      "number": 4834,
+      "posted_msk": "2026-12-17T00:09:29+03:00",
+      "url": "https://t.me/kripershifer/4834?embed=1&mode=tme",
+      "photo": true
+    },
+    {
+      "number": 4925,
+      "posted_msk": "2026-12-17T00:13:13+03:00",
+      "url": "https://t.me/kripershifer/4925?embed=1&mode=tme",
+      "photo": true
+    },
+    {
+      "number": 4996,
+      "posted_msk": "2026-12-17T00:15:45+03:00",
+      "url": "https://t.me/kripershifer/4996?embed=1&mode=tme",
+      "photo": false
+    },
+    {
+      "number": 5025,
+      "posted_msk": "2026-12-17T00:17:51+03:00",
+      "url": "https://t.me/kripershifer/5025?embed=1&mode=tme",
+      "photo": true
+    },
+    {
+      "number": 5054,
+      "posted_msk": "2026-12-17T00:19:53+03:00",
+      "url": "https://t.me/kripershifer/5054?embed=1&mode=tme",
+      "photo": true
+    },
+    {
+      "number": 5083,
+      "posted_msk": "2026-12-17T00:21:12+03:00",
+      "url": "https://t.me/kripershifer/5083?embed=1&mode=tme",
+      "photo": false,
+      "text": "github.com/Foam0/kriper2004-0-0"
+    },
+    {
+      "number": 5095,
+      "posted_msk": "2026-12-17T00:21:41+03:00",
+      "url": "https://t.me/kripershifer/5095?embed=1&mode=tme",
+      "photo": true
+    },
+    {
+      "number": 5117,
+      "posted_msk": "2026-12-17T00:22:52+03:00",
+      "url": "https://t.me/kripershifer/5117?embed=1&mode=tme",
+      "photo": false,
+      "text": "https://youtube.com/watch?v=EB-1yVMK5I8"
+    },
+    {
+      "number": 5127,
+      "posted_msk": "2026-12-17T00:23:29+03:00",
+      "url": "https://t.me/kripershifer/5127?embed=1&mode=tme",
+      "photo": true,
+      "reply_to": "5117"
+    },
+    {
+      "number": 5140,
+      "posted_msk": "2026-12-17T00:23:56+03:00",
+      "url": "https://t.me/kripershifer/5140?embed=1&mode=tme",
+      "photo": false,
+      "text": "https://www.youtube.com/watch?v=EpVLMRupVRE"
+    },
+    {
+      "number": 5146,
+      "posted_msk": "2026-12-17T00:24:34+03:00",
+      "url": "https://t.me/kripershifer/5146?embed=1&mode=tme",
+      "photo": true
+    },
+    {
+      "number": 5176,
+      "posted_msk": "2026-12-17T00:26:42+03:00",
+      "url": "https://t.me/kripershifer/5176?embed=1&mode=tme",
+      "photo": false,
+      "reply_to": "5159",
+      "text": "https://youtu.be/EB-1yVMK5l8"
+    },
+    {
+      "number": 5187,
+      "posted_msk": "2026-12-17T00:27:32+03:00",
+      "url": "https://t.me/kripershifer/5187?embed=1&mode=tme",
+      "photo": false,
+      "text": "https://www.youtube.com/watch?v=mPEs-TdmdQk"
+    },
+    {
+      "number": 5194,
+      "posted_msk": "2026-12-17T00:27:39+03:00",
+      "url": "https://t.me/kripershifer/5194?embed=1&mode=tme",
+      "photo": false,
+      "text": "https://youtu.be/EB-1yVMK5l8"
+    },
+    {
+      "number": 5197,
+      "posted_msk": "2026-12-17T00:28:02+03:00",
+      "url": "https://t.me/kripershifer/5197?embed=1&mode=tme",
+      "photo": false,
+      "reply_to": "5187",
+      "text": "это реальный финал если кому интересно"
+    },
+    {
+      "number": 5220,
+      "posted_msk": "2026-12-17T00:29:12+03:00",
+      "url": "https://t.me/kripershifer/5220?embed=1&mode=tme",
+      "photo": false,
+      "text": "https://www.youtube.com/watch?v=mPEs-TdmdQk"
+    },
+    {
+      "number": 5228,
+      "posted_msk": "2026-12-17T00:29:49+03:00",
+      "url": "https://t.me/kripershifer/5228?embed=1&mode=tme",
+      "photo": false
+    },
+    {
+      "number": 5264,
+      "posted_msk": "2026-12-17T00:31:46+03:00",
+      "url": "https://t.me/kripershifer/5264?embed=1&mode=tme",
+      "photo": true
+    },
+    {
+      "number": 5422,
+      "posted_msk": "2026-12-17T00:40:17+03:00",
+      "url": "https://t.me/kripershifer/5422?embed=1&mode=tme",
+      "photo": false,
+      "text": "https://youtu.be/aZF9-Kt0EZM"
+    },
+    {
+      "number": 5793,
+      "posted_msk": "2026-12-17T01:03:21+03:00",
+      "url": "https://t.me/kripershifer/5793?embed=1&mode=tme",
+      "photo": true,
+      "screen_observations": [
+        "Видно «Нашла! Сразу после RSA», остаток строки закрыт"
+      ]
+    },
+    {
+      "number": 5805,
+      "posted_msk": "2026-12-17T01:04:13+03:00",
+      "url": "https://t.me/kripershifer/5805?embed=1&mode=tme",
+      "photo": true,
+      "screen_observations": [
+        "Указана строка a666COLMrsM и ответ 404",
+        "Указаны 204 символа без пробелов"
+      ]
+    },
+    {
+      "number": 5820,
+      "posted_msk": "2026-12-17T01:05:15+03:00",
+      "url": "https://t.me/kripershifer/5820?embed=1&mode=tme",
+      "photo": false,
+      "reply_to": "5793"
+    },
+    {
+      "number": 5855,
+      "posted_msk": "2026-12-17T01:07:47+03:00",
+      "url": "https://t.me/kripershifer/5855?embed=1&mode=tme",
+      "photo": false,
+      "text": "https://youtu.be/w7n2QXd-PFI"
+    },
+    {
+      "number": 6043,
+      "posted_msk": "2026-12-17T01:26:13+03:00",
+      "url": "https://t.me/kripershifer/6043?embed=1&mode=tme",
+      "photo": false,
+      "text": "https://github.com/Foam0/kriper2004-0-0/blob/main/STATUS.md"
+    },
+    {
+      "number": 6142,
+      "posted_msk": "2026-12-17T01:38:16+03:00",
+      "url": "https://t.me/kripershifer/6142?embed=1&mode=tme",
+      "photo": false,
+      "excerpt": "азка являться, 204 также может быть таймокодом: 2:04 идеально форматируется"
+    },
+    {
+      "number": 6301,
+      "posted_msk": "2026-12-17T02:11:40+03:00",
+      "url": "https://t.me/kripershifer/6301?embed=1&mode=tme",
+      "photo": true
+    },
+    {
+      "number": 6315,
+      "posted_msk": "2026-12-17T02:13:08+03:00",
+      "url": "https://t.me/kripershifer/6315?embed=1&mode=tme",
+      "photo": false,
+      "text": "я открыл с верой что будет дохуя комитов"
+    },
+    {
+      "number": 6317,
+      "posted_msk": "2026-12-17T02:13:18+03:00",
+      "url": "https://t.me/kripershifer/6317?embed=1&mode=tme",
+      "photo": false,
+      "text": "но вот за 3 часа 0"
+    },
+    {
+      "number": 6345,
+      "posted_msk": "2026-12-17T02:16:37+03:00",
+      "url": "https://t.me/kripershifer/6345?embed=1&mode=tme",
+      "photo": false,
+      "reply_to": "5793"
+    },
+    {
+      "number": 6451,
+      "posted_msk": "2026-12-17T02:28:50+03:00",
+      "url": "https://t.me/kripershifer/6451?embed=1&mode=tme",
+      "photo": false,
+      "excerpt": "Финальный RSA-шифр пока не расшифрован."
+    },
+    {
+      "number": 6532,
+      "posted_msk": "2026-12-17T02:54:47+03:00",
+      "url": "https://t.me/kripershifer/6532?embed=1&mode=tme",
+      "photo": false,
+      "text": "но интересно, что 204 символа во вступлении в конце перед ключем очень часто ходим вокруг этого числа"
+    },
+    {
+      "number": 6533,
+      "posted_msk": "2026-12-17T03:05:18+03:00",
+      "url": "https://t.me/kripershifer/6533?embed=1&mode=tme",
+      "photo": true
+    },
+    {
+      "number": 6614,
+      "posted_msk": "2026-12-17T04:13:51+03:00",
+      "url": "https://t.me/kripershifer/6614?embed=1&mode=tme",
+      "photo": false,
+      "text": "https://www.youtube.com/watch?v=-Eexi4WHJ38&list=PLtJ7KV4_6QYYL72xkMKN9lcwwNmE3E_j2&index=44"
+    },
+    {
+      "number": 6615,
+      "posted_msk": "2026-12-17T04:13:55+03:00",
+      "url": "https://t.me/kripershifer/6615?embed=1&mode=tme",
+      "photo": false,
+      "text": "https://www.youtube.com/watch?v=mDvdhpWAYkc&list=PLtJ7KV4_6QYYL72xkMKN9lcwwNmE3E_j2&index=14"
+    },
+    {
+      "number": 6655,
+      "posted_msk": "2026-12-17T07:09:24+03:00",
+      "url": "https://t.me/kripershifer/6655?embed=1&mode=tme",
+      "photo": false,
+      "reply_to": "6646",
+      "text": "Ищем ключ значит"
+    },
+    {
+      "number": 6668,
+      "posted_msk": "2026-12-17T07:44:06+03:00",
+      "url": "https://t.me/kripershifer/6668?embed=1&mode=tme",
+      "photo": false,
+      "reply_to": "6667",
+      "text": "Уже устаревшее считай, я разгадал загадку уже"
+    },
+    {
+      "number": 6670,
+      "posted_msk": "2026-12-17T07:44:25+03:00",
+      "url": "https://t.me/kripershifer/6670?embed=1&mode=tme",
+      "photo": false,
+      "reply_to": "6668",
+      "text": "Точнее 1 часть"
+    },
+    {
+      "number": 6673,
+      "posted_msk": "2026-12-17T07:44:45+03:00",
+      "url": "https://t.me/kripershifer/6673?embed=1&mode=tme",
+      "photo": false,
+      "text": "типо ключ ищут"
+    },
+    {
+      "number": 6676,
+      "posted_msk": "2026-12-17T07:46:39+03:00",
+      "url": "https://t.me/kripershifer/6676?embed=1&mode=tme",
+      "photo": false
+    },
+    {
+      "number": 6677,
+      "posted_msk": "2026-12-17T07:58:48+03:00",
+      "url": "https://t.me/kripershifer/6677?embed=1&mode=tme",
+      "photo": false,
+      "kind": "video preview"
+    },
+    {
+      "number": 6678,
+      "posted_msk": "2026-12-17T07:59:27+03:00",
+      "url": "https://t.me/kripershifer/6678?embed=1&mode=tme",
+      "photo": false,
+      "kind": "service"
+    },
+    {
+      "number": 6679,
+      "posted_msk": "2026-12-17T07:59:29+03:00",
+      "url": "https://t.me/kripershifer/6679?embed=1&mode=tme",
+      "photo": false,
+      "kind": "service"
+    }
+  ],
+  "same_public_profile_in_widget": [
+    [
+      4503,
+      5176
+    ],
+    [
+      4529,
+      5194,
+      5220
+    ],
+    [
+      4651,
+      4783,
+      4834,
+      5025,
+      5054,
+      5793
+    ],
+    [
+      4681,
+      4686,
+      4709
+    ],
+    [
+      5140,
+      5187
+    ],
+    [
+      5083,
+      6043,
+      6315,
+      6317,
+      6345
+    ],
+    [
+      6668,
+      6670
+    ]
+  ],
+  "note": "Совпадение ссылки на публичный профиль в виджете не устанавливает личность автора или способ прохождения. Время публикации не исключает правок.",
+  "oembed": [
+    {
+      "id": "a666COLMrsM",
+      "status": 404
+    },
+    {
+      "id": "mPEs-TdmdQk",
+      "status": 200,
+      "title": "конец"
+    }
+  ],
+  "video_checks": {
+    "EB-1yVMK5I8": "unavailable",
+    "EB-1yVMK5l8": "ointofnoretur / kriper2004 live",
+    "aZF9-Kt0EZM": "unavailable",
+    "w7n2QXd-PFI": "ПАПАНЯ SHORTS / 2026-12-16",
+    "6PrzmBSDU7A": "Слив карты летсплея kriper2004 и про вирусы / 2025-03-31",
+    "-Eexi4WHJ38": "DryPepper / 2023-05-12",
+    "mDvdhpWAYkc": "DryPepper / 2022-12-17"
+  }
+}

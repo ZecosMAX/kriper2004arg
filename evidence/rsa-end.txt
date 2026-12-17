@@ -1,0 +1,28 @@
+https://www.youtube.com/watch?v=mPEs-TdmdQk&t=30s
+Транскрипция с экрана. В шифротексте возможны ошибки чтения похожих символов. Ключ восстановлен из n и e.
+
+RSA-1024
+Padding: OAEP
+Hash: SHA-256
+MGF: MGF1(SHA-256)
+Label: empty
+Plaintext encoding: UTF-8
+Ciphertext encoding: Base64
+e = 65537
+n (hex):
+a202adab54b18f3db7ee00deaa4c88a5629e39ad6ce84595c0f581bd8644a539
+6b1bc0ba3df054280fb44b3512c4390b44b32a387442ca70cbb1c98a435049c0
+6a1247b20efa0e68406fa4a02273bddf62c55a0c6e954f4e5ec69a15d554f9d9
+6fafebdae0d217aa58f2ac8e8b4443657402bb3048374a3b1844d65d9df3f07f
+
+Ciphertext:
+CiDCtRTjlqBj7ambkFrznmadXloFrzeCJxffEM7F5/TEzIFOkaMbM1Wazc6Hp46c
+Ov3aZNzV/R4T0QNzGjlSlqD+n4q2Yvl9CGJ1/jOk+w83pNpLjRjVu+byRM7m9kb5
+L9g2wx5aQxCQyNHSoFX9mxHWGJC1dkKTyh5AqiqG+ek=
+
+-----BEGIN PUBLIC KEY-----
+MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCiAq2rVLGPPbfuAN6qTIilYp45
+rWzoRZXA9YG9hkSlOWsbwLo98FQoD7RLNRLEOQtEsyo4dELKcMuxyYpDUEnAahJH
+sg76DmhAb6SgInO932LFWgxulU9OXsaaFdVU+dlvr+va4NIXqljyrI6LRENldAK7
+MEg3SjsYRNZdnfPwfwIDAQAB
+-----END PUBLIC KEY-----
