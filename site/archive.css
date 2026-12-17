@@ -1,0 +1,164 @@
+:root {
+  color-scheme: dark;
+  --bg: #0c0f0f;
+  --panel: #141918;
+  --accent: #c1fa78;
+  --white: #f3f5ef;
+  --muted: #a4afaa;
+  --line: #303835;
+  --mono: "Cascadia Mono", Consolas, monospace;
+  font: 16px/1.6 "Segoe UI", Arial, sans-serif;
+  background: var(--bg);
+  color: #cbd2cd;
+  scroll-padding-top: 20px;
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body, figure, h1, h2, h3, p { margin: 0 }
+a { color: var(--accent); text-underline-offset: .23em; text-decoration-color: #9cc56b70 }
+a:hover { color: white; text-decoration-color: currentColor }
+button, select { font: inherit; color: inherit; background: var(--panel); padding: 8px 14px; border: 1px solid var(--line); border-radius: 6px; cursor: pointer }
+button:hover, select:hover { border-color: var(--accent); color: var(--accent) }
+button:disabled { opacity: .4; pointer-events: none }
+:focus-visible { outline: 3px solid #ffd589; outline-offset: 4px }
+.skip { position: fixed; top: -100px; background: var(--bg); padding: 10px 24px; z-index: 4 }
+.skip:focus { top: 0 }
+.wrap { width: min(1190px, 90%); margin-inline: auto }
+.bar, .bar nav, .brand, .actions, .heading, figcaption, .links, #pager, .sum div, .library a, footer {
+  display: flex; align-items: center; gap: 20px;
+}
+.bar, .heading, figcaption, #pager, .sum div, .library a, footer { justify-content: space-between }
+header, .hero, .block { border-bottom: 1px solid var(--line) }
+.bar { min-height: 76px; font-size: .94rem }
+.bar a, .actions a, .strip a, .track a, .library a, .brand { text-decoration: none }
+.bar a { color: #c1c9c4 }
+.bar nav { gap: clamp(18px, 2.5vw, 38px) }
+.bar .brand { gap: 12px; color: var(--white); font-size: 1.23rem; font-weight: 720; letter-spacing: -.04em }
+.repo { border: 1px solid #434c47; padding: 6px 16px; border-radius: 6px }
+.bar a:hover, .library a:hover { color: var(--accent) }
+.hero { background: radial-gradient(ellipse at 75% 65%, #1a251b66, transparent 53%), #0b0e0e }
+.cover { display: grid; grid-template-columns: 1fr 1.07fr; gap: 4%; align-items: center; padding-block: clamp(50px, 5vw, 82px) }
+.label, figcaption, .strip b, time, .library span { font: 500 .78rem/1.5 var(--mono); letter-spacing: .06em; color: var(--muted) }
+.label { text-transform: uppercase; color: var(--accent); letter-spacing: .105em }
+.label i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: currentColor; margin: 0 5px 1px 0 }
+h1,h2,h3,.sub { color: var(--white); line-height: 1.1; text-wrap: balance }
+h1 { font-size: clamp(3rem, 6.2vw, 5.25rem); letter-spacing: -.065em; margin: 20px 0 9px; font-weight: 760 }
+h1 span { color: var(--accent) }
+.sub { font-size: clamp(1.6rem, 2.35vw, 2rem); letter-spacing: -.035em; font-weight: 500 }
+.intro, .desc { color: #aab4ae; font-size: 1.07rem; max-width: 760px }
+.intro { max-width: 465px; margin: 22px 0 28px }
+.actions, .links { flex-wrap: wrap; font-size: .93rem; font-weight: 600 }
+.actions { gap: 25px }
+.actions a { color: var(--white) }
+.actions .primary { color: #10190d; background: var(--accent); border-radius: 6px; padding: 13px 20px }
+.primary:hover { background: #d7ffa8 }
+figure { min-width: 0 }
+figure a { display: block; position: relative; cursor: zoom-in }
+figure img { width: 100%; display: block; border-radius: 6px; background: #060707; aspect-ratio: 16/9; object-fit: contain }
+figure a::after { content: '⤢'; position: absolute; bottom: 10px; right: 10px; background: #0b0f0ee6; color: white; width: 32px; text-align: center; font: 22px/32px Arial; border-radius: 4px }
+figure a:hover::after { color: var(--accent) }
+figcaption { margin-top: 10px; font-size: .76rem; letter-spacing: .02em }
+.house { position: relative }
+.house a { border: 1px solid #384336; padding: 8px; border-radius: 4px; background: #070a0a }
+.house a::before { content: ''; position: absolute; inset: -1px; border: 2px solid var(--accent); clip-path: polygon(0 0,5% 0,5% 3px,3px 3px,3px 8%,0 8%,0 0,100% 0,100% 8%,calc(100% - 3px) 8%,calc(100% - 3px) 3px,95% 3px,95% 0,100% 0,100% 100%,95% 100%,95% calc(100% - 3px),calc(100% - 3px) calc(100% - 3px),calc(100% - 3px) 92%,100% 92%,100% 100%,0 100%,0 92%,3px 92%,3px calc(100% - 3px),5% calc(100% - 3px),5% 100%,0 100%) }
+.house img { border-radius: 0 }
+.house a::after { bottom: 14px; right: 14px }
+.block { padding-block: clamp(46px, 5vw, 76px) }
+h2 { font-size: clamp(2rem, 3.2vw, 2.8rem); letter-spacing: -.05em }
+h3 { font-size: clamp(1.6rem, 2.2vw, 2rem); letter-spacing: -.04em; overflow-wrap: anywhere }
+.label + h2, .label + h3 { margin-top: 14px }
+.desc { margin-top: 16px }
+.strip { display: grid; grid-template-columns: repeat(7, minmax(0,1fr)); gap: 12px; margin: 30px 0 18px }
+.strip a { position: relative; color: #c7d0ca; font-weight: 600; font-size: .91rem; border-bottom: 2px solid var(--line); padding-bottom: 11px }
+.strip img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; background: #050605; border-radius: 5px; margin-bottom: 10px; opacity: .74 }
+.strip b { position: absolute; top: 6px; left: 6px; background: #090c0cde; padding: 2px 6px; border-radius: 3px; color: white }
+.strip a[aria-current], .strip a:hover { color: var(--accent); border-color: currentColor }
+.strip a[aria-current] img, .strip a:hover img { opacity: 1 }
+.strip a[aria-current] b { background: var(--accent); color: var(--bg) }
+article,.split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px,4vw,60px); align-items: center }
+article { padding: clamp(22px,3vw,40px); background: var(--panel); border: 1px solid var(--line); border-radius: 9px; margin-top: 18px }
+article, .split, details, .timeline { overflow-wrap: anywhere }
+article p:not(.label), .split p, details p, .links { margin-top: 16px }
+article .result { border-top: 1px solid var(--line); padding-top: 15px; color: var(--white) }
+.result a,code,.cipher { font-family: var(--mono); color: var(--accent) }
+.cipher { font-size: 1.25rem; letter-spacing: .08em }
+del { color: #ff977f }
+#pager { margin-top: 17px; font-size: .92rem }
+#permalink { color: var(--muted) }
+.track { display: grid; grid-template-columns: 36fr 47fr 17fr; gap: 4px; margin-top: 32px }
+.track a { color: #d6dfd8; background: var(--panel); border-top: 3px solid #97caca; padding: 13px 18px; font-size: .95rem }
+.track a:nth-child(2) { border-color: var(--accent) }
+.track a:last-child { border-color: #f3a978 }
+.track a:hover { background: #242d28 }
+.track b { display: block; font: 1.07rem var(--mono); color: var(--white); margin-bottom: 4px }
+.split { margin: 42px 0 }
+details { border-top: 1px solid var(--line); padding-block: 21px }
+summary { list-style: none; display: flex; justify-content: space-between; gap: 25px; cursor: pointer; color: var(--white); font-size: 1.17rem; font-weight: 600; line-height: 1.35 }
+summary::-webkit-details-marker { display:none }
+summary::after { content: '+'; color: var(--accent); font: 1.45rem/1 var(--mono) }
+details[open] summary::after { content: '−' }
+details p { max-width: 840px }
+details > a { display: inline-block; margin-top: 14px }
+.sum { border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: 14px 26px }
+.sum div { padding: 13px 0 }
+.sum div:nth-child(odd):not(:first-child) { border-top: 1px solid #47524c }
+.sum code { font-size: clamp(1.05rem, 1.9vw, 1.6rem); letter-spacing: .09em; color: var(--white); white-space: pre }
+.sum a code { color: var(--accent) }
+small, label, th, footer { color: var(--muted); font-weight: 400 }
+table { width: 100%; max-width: 720px; margin-top: 20px; border-collapse: collapse; text-align: left; font-variant-numeric: tabular-nums }
+th,td { padding: 9px 8px; border-bottom: 1px solid var(--line) }
+.heading { flex-wrap: wrap }
+select { margin-left: 7px; color: var(--white); font-size: .91rem }
+.timeline { padding: 0; margin: 32px 0 0 5px; list-style: none }
+.timeline li { display: grid; grid-template-columns: 200px 1fr; position: relative; border-left: 1px solid #425047; padding: 0 0 24px 25px }
+.timeline li:last-child { padding-bottom: 0; border-color: transparent }
+.timeline li::before { content: ''; position: absolute; top: 7px; left: -5px; width: 9px; height: 9px; background: var(--accent); border-radius: 50% }
+time { font-size: .91rem; color: var(--accent); letter-spacing: 0 }
+.library { display: grid; grid-template-columns: 1fr 1fr; column-gap: 48px; margin-top: 30px }
+.library a { color: var(--white); padding: 17px 0; border-top: 1px solid var(--line) }
+.library span { white-space: nowrap }
+footer { padding: 30px 0 44px; font-size: .9rem }
+dialog { padding: 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; max-width: 96vw; max-height: 96dvh }
+dialog::backdrop { background: #030505eb }
+dialog form { text-align: right }
+dialog img { display: block; max-width: 90vw; max-height: 73dvh; margin: 12px auto; object-fit: contain }
+body:has(dialog[open]) { overflow: hidden }
+@media (max-width: 980px) {
+  .strip { grid-template-columns: repeat(4, minmax(0,1fr)) }
+  article,.split { gap: 26px }
+  .cover { grid-template-columns: 1fr 1fr }
+  .bar nav { gap: 16px }
+  .actions { gap: 12px }
+}
+@media (max-width: 800px) {
+  .bar { flex-wrap: wrap; padding: 14px 0; gap: 14px }
+  .bar nav { order: 3; width: 100%; justify-content: space-between; font-size: .85rem; gap: 8px; overflow-x: auto }
+  .cover,article,.split,.library { grid-template-columns: 1fr }
+  .cover { gap: 32px; padding-block: 40px }
+  .intro { max-width: 100% }
+  h1 { font-size: min(12vw,4.7rem) }
+  .block { padding-block: 42px }
+  .track a { padding: 10px; font-size: .8rem }
+  .track b { font-size: .92rem }
+  .sum code { font-size: 1.2rem }
+}
+@media (max-width: 560px) {
+  :root { font-size: 15px }
+  .bar nav { font-size: clamp(.74rem,3.2vw,.91rem) }
+  .strip { display: flex; overflow-x: auto; padding-bottom: 9px; scroll-snap-type: x proximity; scrollbar-color: #536057 transparent }
+  .strip a { flex: 0 0 39%; scroll-snap-align: start }
+  .timeline li { grid-template-columns: 1fr; gap: 7px; padding-left: 18px }
+  .heading { gap: 13px }
+  .heading .label { font-size: .72rem }
+  .track { grid-template-columns: 1fr 1fr 1fr }
+  .track a { padding: 10px 6px }
+  .sum { padding: 8px 14px }
+  .sum div { gap: 6px }
+  .sum code { font-size: 1rem; letter-spacing: .04em }
+  .links { gap: 10px 15px }
+  #pager { gap: 5px; font-size: .82rem }
+  #pager button { padding: 9px }
+  table { font-size: .85rem }
+  th,td { padding: 8px 4px }
+  dialog img { max-width: 82vw }
+}
