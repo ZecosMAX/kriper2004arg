@@ -70,7 +70,7 @@ def process_item_data(event_number: int) -> str:
     lines, locations = read_image(32, im)
     line = "".join(lines[1:-1])
 
-    append_line(f"data\\keys.csv", f"{event_number};{line}", ensure_newline=True)  # Save the detected lines to a text file
+    append_line(f"data\\keys.csv", f"{event_number},{line}", ensure_newline=True)  # Save the detected lines to a text file
 
     return line  # Return the detected lines if valid data was found
 
